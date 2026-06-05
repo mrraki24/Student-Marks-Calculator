@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="card">
+    <h1 class="center">Student Marks Calculator</h1>
+    <div class="inputs">
+        <input type="text" id ="student"placeholder="Enter student Name" required>
+        <input type="number" id="sub1" placeholder="Telugu" required>
+         <input type="number"id="sub2"  placeholder="English" required>
+        <input type="number" id="sub3" placeholder="Maths" required>
+        <input type="number" id="sub4" placeholder="Social" required>
+        <input type="number" id="sub5" placeholder="Biology" required>
+    </div>
+    <div class="center">
+            <button class="btn" onclick="result()">Result</button>
+                    <button class="btn" onclick="reset()">RESET</button>
+
+    </div>
+    
+    
+</div>
+<div id="output" class="card2"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
